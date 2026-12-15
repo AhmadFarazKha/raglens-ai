@@ -1,0 +1,4 @@
+# RAGLens AI core uses only the Python standard library: no dependencies.
+# Optional, only for regenerating the demo chart/video in scripts/run_demo.py:
+# Pillow>=10.0
+# (ffmpeg must also be on PATH for the demo video)
